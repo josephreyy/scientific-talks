@@ -2,189 +2,13 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Speaker: Oliver Stegle (DKFZ)\nVenue: Online\nLink: https://indico.dkfz.de/event/1707/\nDuration: 1h
-DTEND:20261126T090000Z
-LOCATION:Online
-DTSTART:20261126T080000Z
-SUMMARY:Progress in Cancer Research (PiCR) lectures: Computational Genomics and Systems Genetics
-UID:e4837d2e-49dd-4a6b-8edd-6e9bfa848e7f@e483.org
-URL:https://indico.dkfz.de/event/1707/
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Speaker: Eckhard Quandt (Kiel University)\nVenue: BioQuant (INF267)\, SR041\nDuration: 1h
-DTEND:20261123T170000Z
-LOCATION:BioQuant (INF267)\, SR041
-DTSTART:20261123T160000Z
-SUMMARY:FI EMS colloquium: TBA
-UID:c3a6e439-2159-4509-8c9d-dc7d9811171f@c3a6.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Speaker: Jan Henning Klusmann (University Hospital Frankfurt)\nVenue: Lecture Hall (Hörsaal)\, INF 410\, University Hospital Heidelberg\nDuration: 1h
-DTEND:20261130T160000Z
-LOCATION:Lecture Hall (Hörsaal)\, INF 410\, University Hospital Heidelberg
-DTSTART:20261130T150000Z
-SUMMARY:CRC 1709 Series: TBA
-UID:f61925b9-5e5f-4e2e-b593-eda2322143c7@f619.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Speaker: Alexander Sasse (ZMBH)\, Miha Modic (KIT)\, Sam Wilken (JGU Mainz)\, Lars Steinmetz (EMBL)\, Xiaohua Shen (Tsinghua University)\, Chantal Yue Shen (China National GeneBank\, BGI)\, Eileen Furlong (EMBL)\nVenue: AudiMAX Hörsaal- und Lernzentrum\nLink: https://www.syn-gen.de/symposium\nDuration: 8h
 DTEND:20261207T163000Z
 LOCATION:AudiMAX Hörsaal- und Lernzentrum
 DTSTART:20261207T083000Z
 SUMMARY:Synthetic Genomics Symposium (Center SynGen)
-UID:ba7034b2-854a-4e96-9957-d04d905c8e70@ba70.org
+UID:a4a2241a-e9d8-4914-a63c-e01c3dc0e929@a4a2.org
 URL:https://www.syn-gen.de/symposium
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Speaker: Marianna Spatola (IDIBAPS-Hospital Clínic\, University of Barcelona)\nVenue: K1/K2 Seminar Rooms\, DKFZ Communication Center\, INF 280\nDuration: 13h 30m
-DTEND:20261125T113000Z
-LOCATION:K1/K2 Seminar Rooms\, DKFZ Communication Center\, INF 280
-DTSTART:20261124T220000Z
-SUMMARY:BioMed X Lunch Talk Series: Antibody-mediated pathogenic mechanisms in autoimmune encephalitis
-UID:e7eb0cbc-9c7c-4538-bfca-9d9c10f636cf@e7eb.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Speaker: Lena Kutscher (DKFZ)\nVenue: DKFZ Lecture Hall\nDuration: 1h
-DTEND:20261217T160000Z
-LOCATION:DKFZ Lecture Hall
-DTSTART:20261217T150000Z
-SUMMARY:SCIENCE@DKFZ: Neurodevelopmental principles underlying pediatric brain cancer formation
-UID:106f23f9-1b2a-45d2-a845-be861f654078@106f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Speaker: Melanie Böckmann (University of Bremen)\nVenue: Online\nLink: https://eu02web.zoom.us/j/4487251919?pwd=tmIRbaJ0BEbgRcds3WyItIz0XMacdL.1#success\nDuration: 1h 15m
-DTEND:20261126T173000Z
-LOCATION:Online
-DTSTART:20261126T161500Z
-SUMMARY:Global Health Seminar Series: Delivering tobacco cessation in tuberculosis (TB) care: Field experiences from South Asia
-UID:90ad99f3-a811-430d-b351-69a5d671ff6c@90ad.org
-URL:https://eu02web.zoom.us/j/4487251919?pwd=tmIRbaJ0BEbgRcds3WyItIz0XMacdL.1#success
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Speaker: Viet Loan Dao Thi (Center for Integrative Infectious Disease Research (CIID))\, Amit Agarwal (Institute for Anatomy and Cell Biology)\nVenue: Seminar Room 041\, INF 267\nDuration: 1h
-DTEND:20261207T173000Z
-LOCATION:Seminar Room 041\, INF 267
-DTSTART:20261207T163000Z
-SUMMARY:2026 Chica and Heinz Schaller Research Award: Reprogramming the Way We Study Hepatotropic Viruses: The Power of Stem Cell-Derived Culture Models\; A Glial View of the Brain: Connecting Brain State\, Myelin Plasticity\, and Metabolism
-UID:33397ec7-bd70-4e9d-b70d-d8b2f652433c@3339.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Speaker: Ebrahim Asadollahi (Max Planck Institute for Multidisciplinary Sciences)\nVenue: SR25\, BZH (INF 328)\nLink: https://www.izn.uni-heidelberg.de/en/complete-schedule-of-events/izn-lecture-oligodendrocyte-lipid-metabolismin-white-matter-energy-homeostasis-2026-12-16\nDuration: 1h
-DTEND:20261216T130000Z
-LOCATION:SR25\, BZH (INF 328)
-DTSTART:20261216T120000Z
-SUMMARY:IZN Lecture: Oligodendrocyte lipid metabolismin white matter energy homeostasis
-UID:7888aa89-f67d-4dda-9f81-3c358f4e0004@7888.org
-URL:https://www.izn.uni-heidelberg.de/en/complete-schedule-of-events/izn-lecture-oligodendrocyte-lipid-metabolismin-white-matter-energy-homeostasis-2026-12-16
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Speaker: Anne West (Duke University Medical School)\nVenue: SR111\, INF 366\, First Floor\nDuration: 1h
-DTEND:20261130T140000Z
-LOCATION:SR111\, INF 366\, First Floor
-DTSTART:20261130T130000Z
-SUMMARY:IZN Lecture: Dynamic changes in the chromatin landscape orchestrate the maturation of synaptic gene programs in differentiating neurons
-UID:e124fd84-aa24-44e3-8d4d-b1663f366d6c@e124.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Speaker: Madhavi Krishnan (University of Oxford)\nVenue: MPI for Medical Research\, seminar Room A/B\nDuration: 1h 30m
-DTEND:20261202T153000Z
-LOCATION:MPI for Medical Research\, seminar Room A/B
-DTSTART:20261202T140000Z
-SUMMARY:Rudolf Mößbauer Colloquium: TBA
-UID:522bf985-0d2c-41a1-aeb1-e49eb3e918ff@522b.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Speaker: Kobus Herbst (Africa Health Research Institute (AHRI))\nVenue: Online\nLink: https://eu02web.zoom.us/j/4487251919?pwd=tmIRbaJ0BEbgRcds3WyItIz0XMacdL.1#success\nDuration: 1h 15m
-DTEND:20261210T173000Z
-LOCATION:Online
-DTSTART:20261210T161500Z
-SUMMARY:Global Health Seminar Series: Building African Population Cohort Data Infrastructure for Global Health: APCC\, Data Sharing\, and the AHRI Trusted Research Environment
-UID:57b7e178-f2fb-4911-b605-ecba15e5f423@57b7.org
-URL:https://eu02web.zoom.us/j/4487251919?pwd=tmIRbaJ0BEbgRcds3WyItIz0XMacdL.1#success
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Speaker: Jeroen Krijgsveld (DKFZ)\nVenue: DKFZ Lecture Hall\nDuration: 1h
-DTEND:20261123T160000Z
-LOCATION:DKFZ Lecture Hall
-DTSTART:20261123T150000Z
-SUMMARY:SCIENCE@DKFZ: Cancer proteomics: from tissues to single cells⁢
-UID:c06993a7-d29e-4265-a63c-7db69ecda7d0@c069.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Speaker: Thomas Langer (Max Planck Institute for Biology of Ageing)\nVenue: SR 25\, INF 328 (BZH)\nDuration: 1h
-DTEND:20261201T121500Z
-LOCATION:SR 25\, INF 328 (BZH)
-DTSTART:20261201T111500Z
-SUMMARY:BZH Guest Seminar: Stress adaptation of mitochondrial proteostasi s
-UID:6aca3c86-624b-4d8c-be7a-a66e23fd0338@6aca.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Speaker: Laura Fouassier (NABI (Nanomédecine\, Biologie Extracellulaire\, Intégratome et Innovations en santé)\, INSERM)\nVenue: INF 224\, Seminar room 1.004\nDuration: 1h
-DTEND:20261123T171500Z
-LOCATION:INF 224\, Seminar room 1.004
-DTSTART:20261123T161500Z
-SUMMARY:Institute of Pathology Seminar: Cold Atmospheric Plasma for Cholangiocarcinoma: From Preclinical Evidence to Therapeutic Perspectives
-UID:b4110e4d-08e2-482f-aabe-01ca009e662d@b411.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Speaker: Simen Jacobs (KU Leuven)\nVenue: BioQuant\, SR41\nDuration: 1h
-DTEND:20261124T160000Z
-LOCATION:BioQuant\, SR41
-DTSTART:20261124T150000Z
-SUMMARY:BioQuant Seminar: The unreasonable effectiveness of the Arrhenius equation in biology: temperature dependence of complex biochemical timings
-UID:99c7bda7-5e9b-4057-bc25-0f6b3a3e6dbf@99c7.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Speaker: Vibor Laketa (Infectious Diseases Imaging Platform at University Hospital Heidelberg)\, Charlotte Kaplan (Cellnetworks Core Technology Platform)\nVenue: Large Seminar Room (SR41) at BioQuant\nLink: https://www.sci.events/e_230/abcmicroscopy/\nDuration: 3h
-DTEND:20261130T160000Z
-LOCATION:Large Seminar Room (SR41) at BioQuant
-DTSTART:20261130T130000Z
-SUMMARY:HiLight Microscopy Seminar Series: Image data presentation & publication standards
-UID:b740410a-c217-4269-9cb0-fdb11dc5a598@b740.org
-URL:https://www.sci.events/e_230/abcmicroscopy/
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Speaker: Alessandro Ulivi (Universitätsklinikum Heidelberg)\, Christian Schmidt (DKFZ)\, Victor Pérez (Universitätsklinikum Heidelberg)\nVenue: Large Seminar Room (SR41) at BioQuant\nLink: https://www.sci.events/e_230/abcmicroscopy/\nDuration: 3h
-DTEND:20261123T160000Z
-LOCATION:Large Seminar Room (SR41) at BioQuant
-DTSTART:20261123T130000Z
-SUMMARY:HiLight Microscopy Seminar Series: Image Data Management
-UID:56211686-5764-4d0e-83ce-1ab78a37eaf5@5621.org
-URL:https://www.sci.events/e_230/abcmicroscopy/
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Speaker: François Leulier (ENS de Lyon)\nVenue: INF 230\, 0.005\nDuration: 1h
-DTEND:20261210T150000Z
-LOCATION:INF 230\, 0.005
-DTSTART:20261210T140000Z
-SUMMARY:COS Seminar Series
-UID:3e383178-efcc-46ab-aaa4-de46d51db912@3e38.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Speaker: Katya Vinogradova (Rockefeller University)\nVenue: MPI for Medical Research\, seminar Room A/B\nDuration: 1h 30m
-DTEND:20261127T103000Z
-LOCATION:MPI for Medical Research\, seminar Room A/B
-DTSTART:20261127T090000Z
-SUMMARY:Rudolf Mößbauer Colloquium: Chemical Proteomic Approaches to Study and Modulate Immune Cell Function
-UID:0e9b4fa6-356f-4d40-89b6-2b8d4cebef8f@0e9b.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Speaker: Philipp Kellmeyer\, Sivam Suchak                                   (School of Business Informatics and Mathematics\, Universität Mannheim)\nVenue: INF 440\, HS 272\nLink: mailto:andrea.plaza-gonzalez@med.uni-heidelberg.de\nDuration: 1h
-DTEND:20261216T163000Z
-LOCATION:INF 440\, HS 272
-DTSTART:20261216T153000Z
-SUMMARY:Colloquium of the Institute of Human Genetics: Hi-C Analysis of Epigenetic Memory in Diet-Induced Obesity
-UID:a93d36d2-7374-4afe-b002-a27299d5de52@a93d.org
-URL:mailto:andrea.plaza-gonzalez@med.uni-heidelberg.de
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Speaker: Roz Taylor (London School of Hygiene & Tropical Medicine)\nVenue: Room K18\, Im Neuenheimer Feld 130.2\, 1st floor and online\nLink: https://eu02web.zoom.us/j/85794432279?pwd=eTl5aEhWeHZvRDBobjIxbVArdGxUZz09#success\nDuration: 1h
-DTEND:20261201T100000Z
-LOCATION:Room K18\, Im Neuenheimer Feld 130.2\, 1st floor and online
-DTSTART:20261201T090000Z
-SUMMARY:One Health Seminar Series : Anopheles in the Anthropocene: Mosquito-borne diseases in our changing world
-UID:d61e4843-77e9-4b65-9150-766f912f2e52@d61e.org
-URL:https://eu02web.zoom.us/j/85794432279?pwd=eTl5aEhWeHZvRDBobjIxbVArdGxUZz09#success
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Speaker: Hanibal Bohnenberger (Institute of Pathology\, University Medical Center Göttingen)\nVenue: INF 224\, Seminar room 1.004\nDuration: 1h
@@ -192,15 +16,84 @@ DTEND:20260118T171500Z
 LOCATION:INF 224\, Seminar room 1.004
 DTSTART:20260118T161500Z
 SUMMARY:Institute of Pathology Seminar: From Proteome to Diagnostics: Proteomic Tumor States in 1\,000 Colorectal Cancers
-UID:10792a7a-ba1e-47ff-80b0-0956aee21753@1079.org
+UID:8cc185db-e74f-4ec5-8588-0f370a1d9028@8cc1.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Speaker: Tobias Spielmann (Bernhard Nocht Institute for Tropical Medicine)\nVenue: SR 003/004\, CIID\nDuration: 1h
-DTEND:20261201T171500Z
+DESCRIPTION:Speaker: Chong Sun (DKFZ)\nVenue: online\nLink: https://indico.dkfz.de/event/1707/\nDuration: 1h
+DTEND:20261203T090000Z
+LOCATION:online
+DTSTART:20261203T080000Z
+SUMMARY:Progess in Cancer Research (PiCR) lectures: T Cells vs. Tumors: The Molecular Battle for Immune Control
+UID:71a0945d-d50c-4463-b7f5-54f5a14aa68a@71a0.org
+URL:https://indico.dkfz.de/event/1707/
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Speaker: Leo Otuski (Hubrecht Institute)\nVenue: INF 230\, 0.005\nDuration: 1h
+DTEND:20260114T150000Z
+LOCATION:INF 230\, 0.005
+DTSTART:20260114T140000Z
+SUMMARY:COS Seminar Series
+UID:89955f40-cb8b-4f30-8586-0d37a13c1146@8995.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Speaker: Camilla Ciolli Mattioli (Helmholtz Institute Würzburg)\, Piotr Wajda (Holger Erfle and Starkuviene Lab\, UH)\, Katharina Deschler and Arpit Bajpai (Data Space\, HLSA)\, Siamak Redhai (DKFZ)\, Yunfan Bai (UKHD - EMBL-EBI)\, Ezgi Sen (DKFZ)\nVenue: EMBL Heidelberg\, Large Operon\nLink: mailto:multi-space@health-life-sciences.de\nDuration: 3h 30m
+DTEND:20261203T163000Z
+LOCATION:EMBL Heidelberg\, Large Operon
+DTSTART:20261203T130000Z
+SUMMARY:33rd Meeting Single Cell Center Heidelberg: scPAIRturb-seq: Dissecting host-pathogen interactions with scalable single cell RNA profiling of pooled\, bacterial genetic screen\; Open platform for liquid handling and microscopic analysis of transcriptomic perturbations\; The Alliance Data Space - Federated TRE for secure biomedical and clinical data collaboration\; Understanding region-specific cell type formation in the intestine\; Deciphering metabolite mediated cell-cell communication from spatially resolved multi-omic data\; Beyond Panel-Restricted Analyses: Whole Transcriptome Spatial Profiling of Colorectal Cancer with Atera
+UID:27b38b1e-3b0f-4b72-8a4d-823042848283@27b3.org
+URL:mailto:multi-space@health-life-sciences.de
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Speaker: Christian Drosten (Instituts für Virologie\, Charité)\nVenue: SR 003/004\, CIID\nLink: https://ukhd.webex.com/ukhd/j.php?MTID=mfd5bf231839de8bab49e15b5818b8656\nDuration: 1h
+DTEND:20261215T171500Z
 LOCATION:SR 003/004\, CIID
-DTSTART:20261201T161500Z
-SUMMARY:Parasitology Seminar: Hungry malaria parasites: A journey through the hemoglobin uptake pathway with a stochastic twist  of drug resistance
-UID:67934919-3f45-46e2-a159-1d450344fb5a@6793.org
+DTSTART:20261215T161500Z
+SUMMARY:Molecular Virology Seminar: TBA
+UID:f556d60c-52bd-4fc3-84b6-924ed15e494f@f556.org
+URL:https://ukhd.webex.com/ukhd/j.php?MTID=mfd5bf231839de8bab49e15b5818b8656
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Speaker: Ebrahim Asadollahi (Max Planck Institute for Multidisciplinary Sciences)\nVenue: SR25\, BZH (INF 328)\nLink: https://www.izn.uni-heidelberg.de/en/complete-schedule-of-events/izn-lecture-oligodendrocyte-lipid-metabolismin-white-matter-energy-homeostasis-2026-12-16\nDuration: 1h
+DTEND:20261216T130000Z
+LOCATION:SR25\, BZH (INF 328)
+DTSTART:20261216T120000Z
+SUMMARY:IZN Lecture: Oligodendrocyte lipid metabolismin white matter energy homeostasis
+UID:638bd69b-2406-464c-84ba-5c50ac69a0fe@638b.org
+URL:https://www.izn.uni-heidelberg.de/en/complete-schedule-of-events/izn-lecture-oligodendrocyte-lipid-metabolismin-white-matter-energy-homeostasis-2026-12-16
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Speaker: Philipp Kellmeyer\, Sivam Suchak                                   (School of Business Informatics and Mathematics\, Universität Mannheim)\nVenue: INF 440\, HS 272\nLink: mailto:andrea.plaza-gonzalez@med.uni-heidelberg.de\nDuration: 1h
+DTEND:20261216T163000Z
+LOCATION:INF 440\, HS 272
+DTSTART:20261216T153000Z
+SUMMARY:Colloquium of the Institute of Human Genetics: Hi-C Analysis of Epigenetic Memory in Diet-Induced Obesity
+UID:a026e995-d1b2-43d3-b8c1-b7c3a9a2e206@a026.org
+URL:mailto:andrea.plaza-gonzalez@med.uni-heidelberg.de
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Speaker: Franziska Hentzschel (Universitätsklinikum Heidelberg)\, Stefan Jordan (Universitätsklinikum Heidelberg)\nVenue: SR 003/004\, CIID\nDuration: 1h
+DTEND:20261208T171500Z
+LOCATION:SR 003/004\, CIID
+DTSTART:20261208T161500Z
+SUMMARY:CIID Seminar: Hungry malaria parasites: A journey through the hemoglobin uptake pathway with a stochastic twist  of drug resistance\; The microbiota couples systemic metabolism and immunity through intestinal physicochemical homeostasis
+UID:9df686e7-12a8-4e25-a287-e97ae6e16d67@9df6.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Speaker: Lena Kutscher (DKFZ)\nVenue: DKFZ Lecture Hall\nDuration: 1h
+DTEND:20261217T160000Z
+LOCATION:DKFZ Lecture Hall
+DTSTART:20261217T150000Z
+SUMMARY:SCIENCE@DKFZ: Neurodevelopmental principles underlying pediatric brain cancer formation
+UID:61497cd0-303d-4344-9b76-1c605ab9d89e@6149.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Speaker: Laura Lorenzo-Orts (Institute of Molecular Biology gGmbH Mainz)\nVenue: Laura Lorenzo-Orts (Institute of Molecular Biology gGmbH Mainz) ​\nDuration: 1h
+DTEND:20261202T170000Z
+LOCATION:Laura Lorenzo-Orts (Institute of Molecular Biology gGmbH Mainz) ​
+DTSTART:20261202T160000Z
+SUMMARY:ZMBH Guest Lecture: Hold or release the message: molecular decisions in development
+UID:92747d01-edb3-4e89-859a-ddc9f7211f17@9274.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Speaker: Chong Sun (DKFZ)\nVenue: Online\nLink: https://indico.dkfz.de/event/1707/\nDuration: 1h
@@ -208,8 +101,25 @@ DTEND:20261203T090000Z
 LOCATION:Online
 DTSTART:20261203T080000Z
 SUMMARY:Progress in Cancer Research (PiCR) lectures: T Cells vs. Tumors: The Molecular Battle for Immune Control
-UID:a19df472-a3c0-413f-8f28-88bad7230cc0@a19d.org
+UID:e5e7c154-0cf8-4842-bd11-d6a9251ec8e6@e5e7.org
 URL:https://indico.dkfz.de/event/1707/
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Speaker: Alec Cali (Universitätsklinikum Heidelberg)\nVenue: Room K16\, Im Neuenheimer Feld 130.2\nLink: https://eu02web.zoom.us/j/85794432279?pwd=eTl5aEhWeHZvRDBobjIxbVArdGxUZz09#success\nDuration: 1h
+DTEND:20260114T100000Z
+LOCATION:Room K16\, Im Neuenheimer Feld 130.2
+DTSTART:20260114T090000Z
+SUMMARY:One Health Seminar Series: Measuring support for One Health policies and interventions through experimental methods
+UID:e548ad2c-08d5-489d-a309-6866379a4541@e548.org
+URL:https://eu02web.zoom.us/j/85794432279?pwd=eTl5aEhWeHZvRDBobjIxbVArdGxUZz09#success
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Speaker: Madhavi Krishnan (University of Oxford)\, Leanne Li (The Francis Crick Institute)\nVenue: MPI for Medical Research\, seminar Room A/B\nDuration: 2h
+DTEND:20261202T100000Z
+LOCATION:MPI for Medical Research\, seminar Room A/B
+DTSTART:20261202T080000Z
+SUMMARY:Rudolf Mößbauer Colloquium: Molecular Structure from Motion: A New Era of Single-Molecule Measurement\; Making sense of cancer: A neurobiology perspective
+UID:d5f55b6a-6cca-430e-8642-27fd092f9db5@d5f5.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Speaker: Marisa Karow ( Institut für Biochemie\, FAU Erlangen)\nVenue: INF 440\, HS 272\nLink: mailto:Andrea.Plaza-Gonzalez@med.uni-heidelberg.de\nDuration: 1h
@@ -217,7 +127,40 @@ DTEND:20260224T163000Z
 LOCATION:INF 440\, HS 272
 DTSTART:20260224T153000Z
 SUMMARY:Colloquium of the Institute of Human Genetics: eXploring human neurodevelopmental diseases using brain organoid models
-UID:0b778ace-4e4f-403a-9ec3-4e0ff7869550@0b77.org
+UID:2feb93e4-fb93-46be-a671-62b37a1ad03b@2feb.org
 URL:mailto:Andrea.Plaza-Gonzalez@med.uni-heidelberg.de
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Speaker: François Leulier (ENS de Lyon)\nVenue: INF 230\, 0.005\nDuration: 1h
+DTEND:20261210T150000Z
+LOCATION:INF 230\, 0.005
+DTSTART:20261210T140000Z
+SUMMARY:COS Seminar Series
+UID:bd77e38f-a766-43da-9859-fc731d95a362@bd77.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Speaker: Viet Loan Dao Thi (Center for Integrative Infectious Disease Research (CIID))\, Amit Agarwal (Institute for Anatomy and Cell Biology)\nVenue: Seminar Room 041\, INF 267\nDuration: 1h
+DTEND:20261207T173000Z
+LOCATION:Seminar Room 041\, INF 267
+DTSTART:20261207T163000Z
+SUMMARY:2026 Chica and Heinz Schaller Research Award: Reprogramming the Way We Study Hepatotropic Viruses: The Power of Stem Cell-Derived Culture Models\; A Glial View of the Brain: Connecting Brain State\, Myelin Plasticity\, and Metabolism
+UID:9f745107-7ab0-4d15-84af-0a23ff406753@9f74.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Speaker: Gabor Bakos (DKFZ)\; Stefan Maurer (Max Planck Institut für medizinische Forschung)\nVenue: INF 289\, Seminar Rooms 2/3 audiMAX\nDuration: 1h
+DTEND:20261203T163000Z
+LOCATION:INF 289\, Seminar Rooms 2/3 audiMAX
+DTSTART:20261203T153000Z
+SUMMARY:SynthImmune Seminar Series
+UID:18b4fd2e-f71e-4854-a3eb-4a7f4b21b854@18b4.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Speaker: Kobus Herbst (Africa Health Research Institute (AHRI))\nVenue: Online\nLink: https://eu02web.zoom.us/j/4487251919?pwd=tmIRbaJ0BEbgRcds3WyItIz0XMacdL.1#success\nDuration: 1h 15m
+DTEND:20261210T173000Z
+LOCATION:Online
+DTSTART:20261210T161500Z
+SUMMARY:Global Health Seminar Series: Building African Population Cohort Data Infrastructure for Global Health: APCC\, Data Sharing\, and the AHRI Trusted Research Environment
+UID:14d1e042-813f-43fd-b5ed-32ba303729fb@14d1.org
+URL:https://eu02web.zoom.us/j/4487251919?pwd=tmIRbaJ0BEbgRcds3WyItIz0XMacdL.1#success
 END:VEVENT
 END:VCALENDAR
